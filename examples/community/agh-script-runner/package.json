@@ -1,0 +1,33 @@
+{
+  "name": "agh-script-runner",
+  "version": "0.1.0",
+  "description": "Register local scripts as buttons: parameters, live output, replayable run history — shared by you and the agent.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "script-runner",
+    "automation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ]
+  }
+}
