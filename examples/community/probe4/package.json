@@ -1,0 +1,37 @@
+{
+  "name": "agh-connect-tabbit",
+  "displayName": "AGH Connect Tabbit",
+  "version": "0.1.0",
+  "description": "Connects Tabbit Browser built-in models to AGH as a native tool channel with account import, model catalog, and chat helpers.",
+  "author": "dx2020z (https://github.com/dx2020z)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "agnes-harness",
+    "tabbit",
+    "model-provider",
+    "relay",
+    "free-model"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ]
+  },
+  "files": [
+    "index.mjs"
+  ]
+}
