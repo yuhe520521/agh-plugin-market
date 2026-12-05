@@ -1,0 +1,34 @@
+{
+  "name": "agh-nx",
+  "version": "1.5.0",
+  "description": "Siemens NX (12, 2406, 2506, 2512) integration for AGH: runs NXOpen journals with run_journal.exe and reports whether they succeeded.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "siemens-nx",
+    "ug-nx",
+    "nxopen",
+    "cad"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ]
+  }
+}
