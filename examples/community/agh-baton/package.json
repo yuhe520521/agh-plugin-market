@@ -1,0 +1,33 @@
+{
+  "name": "@vfvrpq/agh-baton",
+  "version": "0.1.0",
+  "description": "Three next-step candidates for the composer: pick one with Tab or 1/2/3, and Baton learns how you write.",
+  "license": "MIT",
+  "author": "439436269-ctrl",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "keywords": [
+    "agh",
+    "agnes",
+    "agnes-harness",
+    "agh-plugin",
+    "composer",
+    "suggestion",
+    "next-step",
+    "candidates"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ]
+  }
+}
