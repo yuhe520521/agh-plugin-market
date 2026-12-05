@@ -1,0 +1,42 @@
+{
+  "name": "agh-composio-plugin",
+  "version": "0.0.12",
+  "type": "module",
+  "description": "在 Agnes Harness 中通过 Composio CLI 访问 1000+ 第三方工具的社区插件",
+  "keywords": [
+    "composio",
+    "cli",
+    "skills",
+    "agents",
+    "plugin"
+  ],
+  "homepage": "https://github.com/ComposioHQ/openclaw-composio-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ComposioHQ/openclaw-composio-plugin.git"
+  },
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:agh-composio-plugin/main",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
