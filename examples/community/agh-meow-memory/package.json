@@ -1,0 +1,34 @@
+{
+  "name": "agh-meow-memory",
+  "version": "0.33.6",
+  "description": "跨会话项目记忆插件：七层记忆读写、关键词检索、项目全景与查重更新，纯本机 JSON 存储。",
+  "keywords": [
+    "memory",
+    "agent-memory",
+    "project-memory",
+    "agnes-harness"
+  ],
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
