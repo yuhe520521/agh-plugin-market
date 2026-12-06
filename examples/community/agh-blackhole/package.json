@@ -1,0 +1,27 @@
+{
+  "name": "agh-blackhole",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "description": "黑洞插件：压缩即归档。到事件视界压缩，原文逐字进 self，索引卡做检索入口。",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
