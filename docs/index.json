@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/providers-hub","repository":{"url":"https://github.com/yuhe520521/agh-providers-hub"},"versions":[{"version":"0.1.0","publishTimestamp":1796897865,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-providers-hub","commit":"54b9c09da42500cc7c57649a098ddd462413e825"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-providers-hub"}]
 }
