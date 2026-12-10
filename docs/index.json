@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/web-bridge","repository":{"url":"https://github.com/yuhe520521/agh-web-bridge"},"versions":[{"version":"0.22.10","publishTimestamp":1796898124,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-web-bridge","commit":"abd60ad7b023818afc91fbe11531ee686830f169"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-web-bridge"}]
 }
